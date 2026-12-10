@@ -1,3 +1,10 @@
+## [0.2.7](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.6...v0.2.7) (2026-12-10)
+
+### :repeat: Chores
+
+* **deps:** update module golang.org/x/net to v0.64.0 [security] ([c72e842](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/c72e842f52c8dd3f08de605ab5306a265b4573f8))
+* **deps:** update module github.com/go-chi/chi/v5 to v5.5.0 [security] ([fc519a7](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/fc519a763e5151af5c9b0d223640e71dc97c4ba0))
+
 ## [0.2.6](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.5...v0.2.6) (2026-12-10)
 
 ### :repeat: Chores
