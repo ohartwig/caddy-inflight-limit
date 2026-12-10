@@ -1,3 +1,9 @@
+## [0.2.6](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.5...v0.2.6) (2026-12-10)
+
+### :repeat: Chores
+
+* **deps:** update module go.opentelemetry.io/otel/sdk/log to v1 [security] ([b4ba834](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/b4ba834e90217a5c32ea81bc06a3284bdfcc85e7))
+
 ## [0.2.5](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.4...v0.2.5) (2026-12-07)
 
 ### :repeat: Chores
