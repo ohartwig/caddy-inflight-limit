@@ -1,3 +1,9 @@
+## [0.2.9](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.8...v0.2.9) (2026-12-14)
+
+### :repeat: Chores
+
+* **deps:** update lefthook hook images ([3984112](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/3984112bbffe8a3ca229e3fa2fb3b9b279ca4952))
+
 ## [0.2.8](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.7...v0.2.8) (2026-12-14)
 
 ### :repeat: Chores
