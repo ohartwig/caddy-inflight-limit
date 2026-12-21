@@ -1,3 +1,9 @@
+## [0.2.11](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.10...v0.2.11) (2026-12-21)
+
+### :repeat: Chores
+
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.145-8.5 ([36de82e](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/36de82ea110f5f6cb9b9da1c0226c9f5f1a468f8))
+
 ## [0.2.10](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.9...v0.2.10) (2026-12-21)
 
 ### :repeat: Continuous Integrations
