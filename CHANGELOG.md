@@ -1,3 +1,13 @@
+## [0.2.10](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.9...v0.2.10) (2026-12-21)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([10ed7d5](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/10ed7d5d2f6cd38ebcaa36e7861e69a87d880434))
+
+### :repeat: Chores
+
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.143-8.5 ([a941446](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/a9414467e52cff27ecb4df1719826c9f54f0f356))
+
 ## [0.2.9](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.8...v0.2.9) (2026-12-14)
 
 ### :repeat: Chores
