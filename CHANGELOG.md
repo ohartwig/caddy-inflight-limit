@@ -1,3 +1,9 @@
+## [0.2.17](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.16...v0.2.17) (2026-12-30)
+
+### :repeat: Chores
+
+* **deps:** update module go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc to v1.48.0 [security] ([34ba484](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/commit/34ba48432a1eca7b8ecf380dbbdab2f79067cccb))
+
 ## [0.2.16](https://git.ole-hartwig.eu/ai-ready-platform/platform/caddy-inflight-limit/compare/v0.2.15...v0.2.16) (2026-12-30)
 
 ### :repeat: Chores
